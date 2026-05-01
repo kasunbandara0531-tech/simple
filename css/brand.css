@@ -1,0 +1,29 @@
+.brand-section {
+  margin: 3.5rem 0 2rem;
+  padding: 2rem 0;
+  background: radial-gradient(circle at top left, rgba(186, 31, 52, 0.08), transparent 35%),
+    var(--bg);
+}
+
+.brand-inner {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+.logo-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.logo-grid span {
+  padding: 1rem 1.2rem;
+  border-radius: 1rem;
+  background: #fff;
+  border: 1px solid var(--border);
+  color: var(--surface-strong);
+  font-size: 0.95rem;
+  text-align: center;
+}

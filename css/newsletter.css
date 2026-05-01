@@ -1,0 +1,39 @@
+.newsletter {
+  margin: 0 auto 3rem;
+  padding: 2rem;
+  background: var(--surface);
+  border-radius: 1.75rem;
+  box-shadow: var(--shadow);
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  gap: 1.25rem;
+  align-items: center;
+}
+
+.newsletter-copy h2 {
+  margin: 0 0 0.75rem;
+}
+
+.newsletter-copy p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.newsletter-form {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.newsletter-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 1rem 1.2rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  outline: none;
+}
+
+.newsletter-form button {
+  white-space: nowrap;
+}
